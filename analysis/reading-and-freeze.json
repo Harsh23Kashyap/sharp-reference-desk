@@ -1,6 +1,6 @@
 {
   "frozen_at": "2026-11-27T22:22:47.667966+00:00",
-  "protocol_sha256": "da5b501c943c7f3f16f770a650a3b2f13498b504802a3decb5f226ed18f298c2",
+  "protocol_sha256": "85e9767d07d83c6d74c613226df3c03b44c7106e53b1741727b863735d249137",
   "attribution_evaluation_started": false,
   "papers": [
     {
@@ -116,5 +116,10 @@
     "SHAP_Multiplicity repository: cited related work, not reproduced",
     "ACS OpenML metadata only; no rows acquired",
     "Paper PDFs remain private; do not redistribute licensed PDFs"
-  ]
+  ],
+  "implementation_sha256": {
+    "scripts/study.py": "40aa1ab137851e38a515b427580fd71d66f0f344f242871b7bb7203dcb590182",
+    "scripts/check_results.py": "134fd77d01dce147d3f9b65f44d5ec626ab65bf916370d16e953adb996966dbd",
+    "tests/test_study.py": "0098d04f0f1be9af5275737153da5e0dbe3ee80545f642537aff1238857f44aa"
+  }
 }
