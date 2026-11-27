@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-28",
+  "local_reviewed_commit": "95f2dd817921a3154ac6730dddcff9f83dd125a4",
+  "ui_score": 20,
+  "ui_max": 24,
+  "axe": {
+    "light": {
+      "version": "4.10.3",
+      "violations": 0,
+      "passes": 51,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 44
+        },
+        {
+          "id": "link-in-text-block",
+          "nodes": 1
+        }
+      ],
+      "scope": "complete document, no exclusions, clean IAB"
+    },
+    "dark": {
+      "version": "4.10.3",
+      "violations": 0,
+      "passes": 51,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 44
+        },
+        {
+          "id": "link-in-text-block",
+          "nodes": 1
+        }
+      ],
+      "scope": "complete document, no exclusions, clean IAB"
+    },
+    "source": {
+      "version": "4.10.3",
+      "violations": 0,
+      "passes": 21,
+      "incomplete": [
+        {
+          "id": "link-in-text-block",
+          "nodes": 1
+        }
+      ],
+      "scope": "complete document, no exclusions, clean IAB"
+    }
+  },
+  "viewport_checks": {
+    "390px": {
+      "document_width": 390,
+      "text100": true,
+      "text200": true
+    },
+    "768px": {
+      "document_width": 768
+    },
+    "1440px": {
+      "document_width": 1440
+    }
+  },
+  "manual_unverified": [
+    "spoken VoiceOver",
+    "clipboard contents",
+    "print output",
+    "every formatting submenu",
+    "OS reduced-motion preference emulation"
+  ],
+  "chrome_extension_findings": "Two unnamed Merlin buttons and html without lang in injected extension shadow DOM; no app-node violations; no exclusions or extension modification",
+  "export": "Actual downloaded JSON matched saved output exactly",
+  "error_recovery": "404 measured data fixture showed Reload; restored real response loaded48cases",
+  "editor": "Explicit owned stylesheet20315chars; temporary outline applied then cancelled;44px nonshrinking icons;200% native modal header wraps",
+  "public_check": {
+    "commit": "95f2dd817921a3154ac6730dddcff9f83dd125a4",
+    "case_count": 48,
+    "reference_action": "Upper-half selected, Minnesota rank49 unchanged and leading feature Theory",
+    "ci": "https://github.com/Harsh23Kashyap/sharp-reference-desk/actions/runs/46078531315"
+  },
+  "performance": "analysis/performance.json"
+}

@@ -16,10 +16,10 @@ The application demonstrates a second, distinct finding: an exact explanation's 
 ## All frozen budgets
 
 | Requested hybrid rows | Native mean L2 | Shared mean L2 | Shared minus native | Empirical 95% interval |
-|---|---:|---:|---:|---|
-| 512 | 6.069 | 5.720 | -0.349 | [-1.775, +1.014] |
-| 1,024 | 3.669 | 3.075 | -0.594 | [-1.296, +0.146] |
-| 2,048 | 2.463 | 0.954 | -1.509 | [-1.840, -1.170] |
+| --------------------- | -------------: | -------------: | ------------------: | ---------------------- |
+| 512                   |          6.069 |          5.720 |              -0.349 | [-1.775, +1.014]       |
+| 1,024                 |          3.669 |          3.075 |              -0.594 | [-1.296, +0.146]       |
+| 2,048                 |          2.463 |          0.954 |              -1.509 | [-1.840, -1.170]       |
 
 The 2,048-row secondary comparison is favorable within this study; it does not replace the prespecified 1,024-row primary result. Shared background sizes were 32/64/128, compared with native per-marginal sizes 8/16/32. More distinct reference rows and common-draw/coalition reuse change together. This experiment does not isolate their effects or establish a general improvement.
 
