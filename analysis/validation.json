@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "cases": 48,
+  "sampled_outputs": 5760,
+  "cache_comparisons": 24,
+  "independent_rank_cells": 144384,
+  "maximum_rank_cell_difference": 0,
+  "checks": [
+    "input hash and feature schema",
+    "all historical institution IDs/scores/ranks",
+    "every exact hybrid rank",
+    "permutation-average Shapley identity",
+    "every sampled attribution from saved draw indices",
+    "native exact/library parity",
+    "reference population membership and values",
+    "all saved metrics and bootstrap endpoints",
+    "cache parity"
+  ],
+  "study_sha256": "872a63ff5961e9a274441f4c643d8d4f10fdd3545fbe9a807439e6fcf49701ac"
+}

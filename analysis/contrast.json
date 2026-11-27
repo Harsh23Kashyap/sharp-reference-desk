@@ -1,0 +1,89 @@
+{
+  "method": "WCAG relative-luminance calculation from actual CSS tokens; SVG/scroll-clipped text manual follow-up",
+  "checks": [
+    {
+      "theme": "light",
+      "role": "body/chart primary text",
+      "foreground": "#282b29",
+      "background": "#f5f2e9",
+      "contrast": 12.781
+    },
+    {
+      "theme": "light",
+      "role": "body/list muted text",
+      "foreground": "#62645a",
+      "background": "#f5f2e9",
+      "contrast": 5.376
+    },
+    {
+      "theme": "light",
+      "role": "figure text",
+      "foreground": "#282b29",
+      "background": "#fcfaf5",
+      "contrast": 13.716
+    },
+    {
+      "theme": "light",
+      "role": "figure secondary text",
+      "foreground": "#62645a",
+      "background": "#fcfaf5",
+      "contrast": 5.769
+    },
+    {
+      "theme": "light",
+      "role": "data bars/selected figure ink",
+      "foreground": "#805b18",
+      "background": "#fcfaf5",
+      "contrast": 5.874
+    },
+    {
+      "theme": "light",
+      "role": "primary action text",
+      "foreground": "#f5f2e9",
+      "background": "#282b29",
+      "contrast": 12.781
+    },
+    {
+      "theme": "dark",
+      "role": "body/chart primary text",
+      "foreground": "#f2f0e5",
+      "background": "#222522",
+      "contrast": 13.55
+    },
+    {
+      "theme": "dark",
+      "role": "body/list muted text",
+      "foreground": "#c5c4b8",
+      "background": "#222522",
+      "contrast": 8.823
+    },
+    {
+      "theme": "dark",
+      "role": "figure text",
+      "foreground": "#f2f0e5",
+      "background": "#2b2e28",
+      "contrast": 12.053
+    },
+    {
+      "theme": "dark",
+      "role": "figure secondary text",
+      "foreground": "#c5c4b8",
+      "background": "#2b2e28",
+      "contrast": 7.848
+    },
+    {
+      "theme": "dark",
+      "role": "data bars/selected figure ink",
+      "foreground": "#e9bf6d",
+      "background": "#2b2e28",
+      "contrast": 7.964
+    },
+    {
+      "theme": "dark",
+      "role": "primary action text",
+      "foreground": "#222522",
+      "background": "#f2f0e5",
+      "contrast": 13.55
+    }
+  ]
+}

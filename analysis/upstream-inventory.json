@@ -1,0 +1,719 @@
+{
+  "repository": "DataResponsibly/ShaRP",
+  "revision": "6543226b7c4952aab61a15a977964344cabbf929",
+  "tree": [
+    {
+      "path": ".coveragerc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acb1793cfc110b320ff6a1938f64928148cb3ec9",
+      "size": 335,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/acb1793cfc110b320ff6a1938f64928148cb3ec9"
+    },
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9e733bdd16d348ce7209ed20bfaa5e0b4092fc05",
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/trees/9e733bdd16d348ce7209ed20bfaa5e0b4092fc05"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3d5fd8ef6a9170679ec8e3ac0a59231216568f2a",
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/trees/3d5fd8ef6a9170679ec8e3ac0a59231216568f2a"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/0_bug_report.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2250455c1168961fd7b009b80d45a568c2e74cfc",
+      "size": 4167,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/2250455c1168961fd7b009b80d45a568c2e74cfc"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/1_feature_request.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "544d510fad30e436877c2f2b4a0f6c57cd586797",
+      "size": 515,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/544d510fad30e436877c2f2b4a0f6c57cd586797"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/2_doc_improvement.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "493592041f4b6e0dae0f8a0f86f77d0e1ab7b29b",
+      "size": 581,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/493592041f4b6e0dae0f8a0f86f77d0e1ab7b29b"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/3_question.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee56460ca353ffce7b8c41b8e8647a10697ebcba",
+      "size": 186,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/ee56460ca353ffce7b8c41b8e8647a10697ebcba"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/4_blank_template.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "846f976450ae2132dfdf48952b10a81e9a15b001",
+      "size": 178,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/846f976450ae2132dfdf48952b10a81e9a15b001"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ac14e30c4678bc910f98b17e49aea32948a9f3b",
+      "size": 205,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/0ac14e30c4678bc910f98b17e49aea32948a9f3b"
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f913cd3b7bd5150ed087fb3605a29dd7ffde4817",
+      "size": 1946,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/f913cd3b7bd5150ed087fb3605a29dd7ffde4817"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "955c377b5c43cd5535c40098671b7afaebfcc2d8",
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/trees/955c377b5c43cd5535c40098671b7afaebfcc2d8"
+    },
+    {
+      "path": ".github/workflows/changelog-generator.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbc5a8ca8ab2920cba1c9e2ac9c5b3afeb3be365",
+      "size": 951,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/bbc5a8ca8ab2920cba1c9e2ac9c5b3afeb3be365"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab801ac40b3a57f4b29ae99ac2ab72ac47bc4133",
+      "size": 1897,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/ab801ac40b3a57f4b29ae99ac2ab72ac47bc4133"
+    },
+    {
+      "path": ".github/workflows/deploy-docs.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85d56b4f085ffd684f4eef1b293dfa57cd3f6abd",
+      "size": 2057,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/85d56b4f085ffd684f4eef1b293dfa57cd3f6abd"
+    },
+    {
+      "path": ".github/workflows/pypi-publish.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec703542bea249a6189abf2bc1fc23dd2c1ef679",
+      "size": 1091,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/ec703542bea249a6189abf2bc1fc23dd2c1ef679"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77a87f8f9fe4895d045880f398260b60bff43e9d",
+      "size": 1112,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/77a87f8f9fe4895d045880f398260b60bff43e9d"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d1af43769be0dcfa96e48eb11cfca1b77e29e5e",
+      "size": 5224,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/4d1af43769be0dcfa96e48eb11cfca1b77e29e5e"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d93aaa121fc173b1d3fbc46bc243363edc608263",
+      "size": 6614,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/d93aaa121fc173b1d3fbc46bc243363edc608263"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e10eed2a435a25e1a791d2dbaa7e4690ac55024",
+      "size": 1100,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/0e10eed2a435a25e1a791d2dbaa7e4690ac55024"
+    },
+    {
+      "path": "Makefile",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab6cd0d5915f800661d215fe7266d0e3e9ab2729",
+      "size": 4358,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/ab6cd0d5915f800661d215fe7266d0e3e9ab2729"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "86af113657967042de1da19db60fa770d1a03610",
+      "size": 3203,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/86af113657967042de1da19db60fa770d1a03610"
+    },
+    {
+      "path": "doc",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e3498d6b11a7a0f1c5d4ff0939ca607b3e562dcd",
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/trees/e3498d6b11a7a0f1c5d4ff0939ca607b3e562dcd"
+    },
+    {
+      "path": "doc/Makefile",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b59830e6b539613fb96c710728a2f73d0ce7f010",
+      "size": 723,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/b59830e6b539613fb96c710728a2f73d0ce7f010"
+    },
+    {
+      "path": "doc/_templates",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "072ef061cb2dc06e757b23c146f2449c5ff0ff4f",
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/trees/072ef061cb2dc06e757b23c146f2449c5ff0ff4f"
+    },
+    {
+      "path": "doc/_templates/class.rst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50b74830cc1e44a571104a97c8b1b8daa69d70ec",
+      "size": 328,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/50b74830cc1e44a571104a97c8b1b8daa69d70ec"
+    },
+    {
+      "path": "doc/_templates/function.rst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ba355d57c873dcd0f43e0471b0df1b8d2a98374",
+      "size": 229,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/4ba355d57c873dcd0f43e0471b0df1b8d2a98374"
+    },
+    {
+      "path": "doc/_templates/numpydoc_docstring.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd6a35f7662b07dc9058a8ccc0a42e161ddbc6a8",
+      "size": 214,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/fd6a35f7662b07dc9058a8ccc0a42e161ddbc6a8"
+    },
+    {
+      "path": "doc/api.rst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b371d46db99f0a6ba32fab32de559ad37fec2c1f",
+      "size": 1220,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/b371d46db99f0a6ba32fab32de559ad37fec2c1f"
+    },
+    {
+      "path": "doc/conf.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f51bf28f37a7285db9058934bf36b09c85cc0d6b",
+      "size": 1749,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/f51bf28f37a7285db9058934bf36b09c85cc0d6b"
+    },
+    {
+      "path": "doc/index.rst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ac941afb5f339144006b23ff0a393de18d5ea05",
+      "size": 1822,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/6ac941afb5f339144006b23ff0a393de18d5ea05"
+    },
+    {
+      "path": "doc/make.bat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32bb24529f92346af26219baed295b7488b77534",
+      "size": 800,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/32bb24529f92346af26219baed295b7488b77534"
+    },
+    {
+      "path": "examples",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "904735b8223dd1c1a9d32ae17461bdfbbb88cf9e",
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/trees/904735b8223dd1c1a9d32ae17461bdfbbb88cf9e"
+    },
+    {
+      "path": "examples/README.rst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c67e8e98574d28163ff398816f81e53a2b85c012",
+      "size": 103,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/c67e8e98574d28163ff398816f81e53a2b85c012"
+    },
+    {
+      "path": "examples/plot_basic_usage.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d725ee60e807cd69e0bdc40d0d7ed8a9b310dbb",
+      "size": 2947,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/1d725ee60e807cd69e0bdc40d0d7ed8a9b310dbb"
+    },
+    {
+      "path": "examples/plot_group_explanations.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89b54189d9b610cb69fb54d4848efb2db118504e",
+      "size": 4121,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/89b54189d9b610cb69fb54d4848efb2db118504e"
+    },
+    {
+      "path": "examples/plot_mixed_data.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65d606dde2a6e211d35c7d5f8b459d78fbb0ebe0",
+      "size": 3514,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/65d606dde2a6e211d35c7d5f8b459d78fbb0ebe0"
+    },
+    {
+      "path": "examples/plot_population_analysis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6ff2cce2338e2c4ed8af67e3b8761cce6daab7b",
+      "size": 4860,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/c6ff2cce2338e2c4ed8af67e3b8761cce6daab7b"
+    },
+    {
+      "path": "examples/plot_qoi_comparison.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b37257205994ca5f783370ff3258a1799265e08",
+      "size": 5898,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/7b37257205994ca5f783370ff3258a1799265e08"
+    },
+    {
+      "path": "examples/plot_running_time.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45458efde79483aa6706bb1c5e374eaf006d45e2",
+      "size": 5049,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/45458efde79483aa6706bb1c5e374eaf006d45e2"
+    },
+    {
+      "path": "setup.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae75fc42257a8fa2a5905deac98a558865d11d55",
+      "size": 2359,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/ae75fc42257a8fa2a5905deac98a558865d11d55"
+    },
+    {
+      "path": "sharp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ad6c5019acc967f3d5a3eac0d8780ddf2de358cc",
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/trees/ad6c5019acc967f3d5a3eac0d8780ddf2de358cc"
+    },
+    {
+      "path": "sharp/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52da29a6c0b4c81a198cc77d84415fc4fee99479",
+      "size": 1350,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/52da29a6c0b4c81a198cc77d84415fc4fee99479"
+    },
+    {
+      "path": "sharp/_measures.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ae60fb931ab69d80aff1fb6b921cca317264504",
+      "size": 6305,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/5ae60fb931ab69d80aff1fb6b921cca317264504"
+    },
+    {
+      "path": "sharp/_min_dependencies.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51b66817c6de337f38f3d3e9fc7d3f00ba992ebf",
+      "size": 1782,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/51b66817c6de337f38f3d3e9fc7d3f00ba992ebf"
+    },
+    {
+      "path": "sharp/_version.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da3aa6127e1327df5d7f73538796bf886a6ea221",
+      "size": 592,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/da3aa6127e1327df5d7f73538796bf886a6ea221"
+    },
+    {
+      "path": "sharp/base.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ad5771c55e1daab35adfb11fa382c68ddda55e2",
+      "size": 18332,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/8ad5771c55e1daab35adfb11fa382c68ddda55e2"
+    },
+    {
+      "path": "sharp/metrics",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8c5a742f7151c6949a17198345872c3f29037c0c",
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/trees/8c5a742f7151c6949a17198345872c3f29037c0c"
+    },
+    {
+      "path": "sharp/metrics/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f34b71e76b0b5a686ff0c8a7e4b962ab136cd80b",
+      "size": 579,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/f34b71e76b0b5a686ff0c8a7e4b962ab136cd80b"
+    },
+    {
+      "path": "sharp/metrics/_base.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "905eec45c39089d27dd1b2c0035f939a8efa45e9",
+      "size": 12598,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/905eec45c39089d27dd1b2c0035f939a8efa45e9"
+    },
+    {
+      "path": "sharp/metrics/_consistency.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef73d4054fb4cefaa859a1a4dd746c59099f7c09",
+      "size": 295,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/ef73d4054fb4cefaa859a1a4dd746c59099f7c09"
+    },
+    {
+      "path": "sharp/metrics/_fidelity.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e26940af2a00cf21c7947be86d6a43da5bedaf0",
+      "size": 808,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/9e26940af2a00cf21c7947be86d6a43da5bedaf0"
+    },
+    {
+      "path": "sharp/metrics/_sensitivity.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2df3ecf51fffd8b68245cdefa61337c9d34bb4a",
+      "size": 6064,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/b2df3ecf51fffd8b68245cdefa61337c9d34bb4a"
+    },
+    {
+      "path": "sharp/metrics/tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e71382a3a2ef3e066acffac71106126c85a661f6",
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/trees/e71382a3a2ef3e066acffac71106126c85a661f6"
+    },
+    {
+      "path": "sharp/metrics/tests/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "sharp/metrics/tests/test_base.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39c8f722cf371322702452055bda8b3de92fa651",
+      "size": 869,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/39c8f722cf371322702452055bda8b3de92fa651"
+    },
+    {
+      "path": "sharp/metrics/tests/test_fidelity.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87265f53f47586c364bab1d35ba839f02b5e5018",
+      "size": 2004,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/87265f53f47586c364bab1d35ba839f02b5e5018"
+    },
+    {
+      "path": "sharp/qoi",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ba467bd1b93ac0984793477bac6f79621526d8e0",
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/trees/ba467bd1b93ac0984793477bac6f79621526d8e0"
+    },
+    {
+      "path": "sharp/qoi/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30dfc60a2386555d3c33758ad555401079361e58",
+      "size": 328,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/30dfc60a2386555d3c33758ad555401079361e58"
+    },
+    {
+      "path": "sharp/qoi/_qoi.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "168cddb4302dc05a1d8f037160d6928d2d183afc",
+      "size": 6159,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/168cddb4302dc05a1d8f037160d6928d2d183afc"
+    },
+    {
+      "path": "sharp/qoi/base.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "212adf2c4604ce1e88400e42fcf261a5ca8f1b54",
+      "size": 5688,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/212adf2c4604ce1e88400e42fcf261a5ca8f1b54"
+    },
+    {
+      "path": "sharp/qoi/tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5e58f20b20f17c7215c281922202c8a9d902b345",
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/trees/5e58f20b20f17c7215c281922202c8a9d902b345"
+    },
+    {
+      "path": "sharp/qoi/tests/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "sharp/qoi/tests/test_qoi.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dbcd5a4bf43d61f9ec0aaaae8163d2bef567380f",
+      "size": 2756,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/dbcd5a4bf43d61f9ec0aaaae8163d2bef567380f"
+    },
+    {
+      "path": "sharp/qoi/tests/test_top_k.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a99e6c2a34b18c8e4ff011ad641c3f89b01eb37e",
+      "size": 1087,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/a99e6c2a34b18c8e4ff011ad641c3f89b01eb37e"
+    },
+    {
+      "path": "sharp/tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b101f098479325d19bd3b55d95b1ed5d50f2916c",
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/trees/b101f098479325d19bd3b55d95b1ed5d50f2916c"
+    },
+    {
+      "path": "sharp/tests/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "sharp/tests/test_base.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5616e1ddc420e311a97e15c069918369bd81918c",
+      "size": 1495,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/5616e1ddc420e311a97e15c069918369bd81918c"
+    },
+    {
+      "path": "sharp/tests/test_basic_usage.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08e4803e92cb05bd0e31c5df8ffd1918c765fff6",
+      "size": 4298,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/08e4803e92cb05bd0e31c5df8ffd1918c765fff6"
+    },
+    {
+      "path": "sharp/tests/test_docstrings.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4b0af3ee4de9d9e0eafef126d1e510fc02dec39",
+      "size": 8780,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/f4b0af3ee4de9d9e0eafef126d1e510fc02dec39"
+    },
+    {
+      "path": "sharp/utils",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5686c147ebe3ff38396037a6f45c12e9fba81d1d",
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/trees/5686c147ebe3ff38396037a6f45c12e9fba81d1d"
+    },
+    {
+      "path": "sharp/utils/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec455297089ce124c4afb1ec4b77ed460d2bc7b3",
+      "size": 362,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/ec455297089ce124c4afb1ec4b77ed460d2bc7b3"
+    },
+    {
+      "path": "sharp/utils/_checks.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db455f6c7c7fb3d04e7b33f632c5d425836803f6",
+      "size": 2643,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/db455f6c7c7fb3d04e7b33f632c5d425836803f6"
+    },
+    {
+      "path": "sharp/utils/_parallelize.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e36373827d7ac56a45eff213b5df79b693c5c41d",
+      "size": 3069,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/e36373827d7ac56a45eff213b5df79b693c5c41d"
+    },
+    {
+      "path": "sharp/utils/_rank_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d47cc0658f182ef989c3b4f367662c14d17fc467",
+      "size": 331,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/d47cc0658f182ef989c3b4f367662c14d17fc467"
+    },
+    {
+      "path": "sharp/utils/_show_versions.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac615363714f03dd995042b6aaa86b8c31728f5c",
+      "size": 2132,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/ac615363714f03dd995042b6aaa86b8c31728f5c"
+    },
+    {
+      "path": "sharp/utils/_testing.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "665003e2733b713330830247a0f5b44216d3ddb3",
+      "size": 3666,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/665003e2733b713330830247a0f5b44216d3ddb3"
+    },
+    {
+      "path": "sharp/utils/_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f37770d30c201aa6be9b9556c38b03ffeae456b0",
+      "size": 837,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/f37770d30c201aa6be9b9556c38b03ffeae456b0"
+    },
+    {
+      "path": "sharp/utils/tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f7a8b5e3886b8ab75813e5c70a616b5326188159",
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/trees/f7a8b5e3886b8ab75813e5c70a616b5326188159"
+    },
+    {
+      "path": "sharp/utils/tests/test_parallelize.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "baf20a3d87f991752aab31560773574011035168",
+      "size": 428,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/baf20a3d87f991752aab31560773574011035168"
+    },
+    {
+      "path": "sharp/utils/tests/test_show_versions.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57aebea0425c33146b487d2ead098de2c9afc188",
+      "size": 1978,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/57aebea0425c33146b487d2ead098de2c9afc188"
+    },
+    {
+      "path": "sharp/utils/tests/test_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7c8a7dfa2da0d4a00872cdf40d633f502d5f273",
+      "size": 427,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/d7c8a7dfa2da0d4a00872cdf40d633f502d5f273"
+    },
+    {
+      "path": "sharp/visualization",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d4760373d9f2d9f7f14a8e7164124b07b8ae3597",
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/trees/d4760373d9f2d9f7f14a8e7164124b07b8ae3597"
+    },
+    {
+      "path": "sharp/visualization/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc9bade11a65646b54cacbe802c2ebddfc48d208",
+      "size": 113,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/fc9bade11a65646b54cacbe802c2ebddfc48d208"
+    },
+    {
+      "path": "sharp/visualization/_aggregate.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "752d2af80db33c50754f7dc07a328bb8ac65cd0e",
+      "size": 3154,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/752d2af80db33c50754f7dc07a328bb8ac65cd0e"
+    },
+    {
+      "path": "sharp/visualization/_visualization.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d3eff04ab4fc41115e3e7060820082d3f3864a7",
+      "size": 2194,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/2d3eff04ab4fc41115e3e7060820082d3f3864a7"
+    },
+    {
+      "path": "sharp/visualization/_waterfall.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "676f65b938a11bf483a318e1071eb4ed92852e3b",
+      "size": 12836,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/676f65b938a11bf483a318e1071eb4ed92852e3b"
+    },
+    {
+      "path": "sharp/visualization/tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bbdf81d51606fdd843c65d67b80b35d35ff81e46",
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/trees/bbdf81d51606fdd843c65d67b80b35d35ff81e46"
+    },
+    {
+      "path": "sharp/visualization/tests/test_aggregate.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "859ad73cf5728975bfade94de1e73d02df315b59",
+      "size": 1308,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/859ad73cf5728975bfade94de1e73d02df315b59"
+    },
+    {
+      "path": "sharp/visualization/tests/test_visualization.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b05d88697c00e05858c0becb04f3bd952ef8bee7",
+      "size": 2314,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/b05d88697c00e05858c0becb04f3bd952ef8bee7"
+    },
+    {
+      "path": "sharp/visualization/tests/test_waterfall.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bea16e59befc0b2c96c6ed1922e48b2257ba4f8",
+      "size": 1668,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/1bea16e59befc0b2c96c6ed1922e48b2257ba4f8"
+    },
+    {
+      "path": "tox.ini",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3528db76becf13d9fb7250fc50614bffda2dbaa1",
+      "size": 50,
+      "url": "https://api.github.com/repos/DataResponsibly/ShaRP/git/blobs/3528db76becf13d9fb7250fc50614bffda2dbaa1"
+    }
+  ],
+  "truncated": false
+}

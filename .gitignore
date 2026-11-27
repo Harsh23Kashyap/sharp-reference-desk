@@ -10,3 +10,7 @@ website/qa/
 website/dist/
 .DS_Store
 *.log
+analysis/font-source*.css
+analysis/openml-metadata.json
+analysis/ui-skills-*
+analysis/upstream-path.txt
