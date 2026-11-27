@@ -1,0 +1,120 @@
+{
+  "frozen_at": "2026-11-27T22:22:47.667966+00:00",
+  "protocol_sha256": "da5b501c943c7f3f16f770a650a3b2f13498b504802a3decb5f226ed18f298c2",
+  "attribution_evaluation_started": false,
+  "papers": [
+    {
+      "path": "papers/sharp-v5.pdf",
+      "pages": 30,
+      "text_lines_read": "1\u20131809, to EOF",
+      "sha256": "ce6c3ff50f19a98b87ac63036340d9778a15d80de7b6bfb640018f428a11a601",
+      "coverage": "full extracted text, captions, references and appendices; no complete visual figure audit"
+    },
+    {
+      "path": "papers/explanation-multiplicity-v3.pdf",
+      "pages": 39,
+      "text_lines_read": "1\u20132658, to EOF",
+      "sha256": "b45962c01aa49c5d511d662b62d0efeaec2564288e573ef842891cdf5150b49d",
+      "coverage": "full extracted text, captions, references and appendices; no complete visual figure audit"
+    }
+  ],
+  "source_files_read": [
+    {
+      "path": "sources/LICENSE",
+      "sha256": "396a57e05da74ce3430702f7c522ba1089eb3d865fd2a23657daca13c775ac80",
+      "coverage": "read to EOF"
+    },
+    {
+      "path": "sources/README.md",
+      "sha256": "c5af1888d573dd717f1a69e3c5d8595f0c68a5e875358e346c54bcde51748b8f",
+      "coverage": "read to EOF"
+    },
+    {
+      "path": "sources/examples--plot_basic_usage.py",
+      "sha256": "c2f5ebb7ea315c3e51c17e34f6145127b0c222ab28adf4380d965147de356de0",
+      "coverage": "read to EOF"
+    },
+    {
+      "path": "sources/examples--plot_population_analysis.py",
+      "sha256": "fbd5b8e6c3e46a7e9f0f3765c85b9e9d04774c593e3e1e328e18cc336806db54",
+      "coverage": "read to EOF"
+    },
+    {
+      "path": "sources/examples--plot_qoi_comparison.py",
+      "sha256": "498b24f318a73419c03962224c8450f648f9df5976239874044ebc1163faeb1b",
+      "coverage": "read to EOF"
+    },
+    {
+      "path": "sources/setup.py",
+      "sha256": "9198a2d374458edca4d5b1425ae7b7fa58429a2a11fa3d7b64bcf3347d8b9592",
+      "coverage": "read to EOF"
+    },
+    {
+      "path": "sources/sharp--_measures.py",
+      "sha256": "5a75d2f2e00fd37833b57dd29bdefb47d32bd2319d7cec7595eebe3bf089df22",
+      "coverage": "read to EOF"
+    },
+    {
+      "path": "sources/sharp--base.py",
+      "sha256": "b5104bfa3b10d7feb712e43c68638a642b084f2805394e1bf9ade17a2b409381",
+      "coverage": "read to EOF"
+    },
+    {
+      "path": "sources/sharp--metrics--_base.py",
+      "sha256": "e5221be8e180e63f7bccb294ec39b541557c857be8024b77503eabef6ef05943",
+      "coverage": "read to EOF"
+    },
+    {
+      "path": "sources/sharp--metrics--_sensitivity.py",
+      "sha256": "638cf3aa3faea81bead6d32f13a3f5ef81c36831aa472a585d8be593408e8e9b",
+      "coverage": "read to EOF"
+    },
+    {
+      "path": "sources/sharp--metrics--tests--test_fidelity.py",
+      "sha256": "a41fa06e34bcd9dc1f18c8bd85240f7348657b4e4ea88b749b8c4a32479fd3a6",
+      "coverage": "read to EOF"
+    },
+    {
+      "path": "sources/sharp--qoi--_qoi.py",
+      "sha256": "ca1e3d92de4dfec5c12f324f0ad84775a726da48261397492ef24368fb3fe54e",
+      "coverage": "read to EOF"
+    },
+    {
+      "path": "sources/sharp--qoi--base.py",
+      "sha256": "0c75b1cb035f50868574ad015a5fe4a62fcd4b74ab3e645a65e0129439eff923",
+      "coverage": "read to EOF"
+    },
+    {
+      "path": "sources/sharp--qoi--tests--test_qoi.py",
+      "sha256": "68b60d46cfac400095537b40aa9e1820ccffd67f27229426d6edc3384045f4a0",
+      "coverage": "read to EOF"
+    },
+    {
+      "path": "sources/sharp--tests--test_basic_usage.py",
+      "sha256": "cb8a842cc88a176b0c45e0ea05736cc9eb25066f13bba42e31e9d2c59652ff20",
+      "coverage": "read to EOF"
+    },
+    {
+      "path": "sources/sharp--utils--_checks.py",
+      "sha256": "7097059edbba2923950e2073c3769c9c4420b632b12a213da9e110717de31203",
+      "coverage": "read to EOF"
+    },
+    {
+      "path": "sources/sharp--utils--_parallelize.py",
+      "sha256": "598041df207d7ce45d3352e9cf083b23183bb4d1b58670210831228479a89a53",
+      "coverage": "read to EOF"
+    },
+    {
+      "path": "sources/sharp--utils--_rank_utils.py",
+      "sha256": "5b4053931863f775f904d91bba88c96461d1181582d9242640ca03b58a0852bc",
+      "coverage": "read to EOF"
+    }
+  ],
+  "exclusions": [
+    "SafeNudge ACL2025 paper: legitimate faculty lead, outside selected ranking study; not full-read",
+    "Unselected ShaRP repository files: acquired dependency code, not full-read unless named in ledger",
+    "SHAP_Multiplicity repository: cited related work, not reproduced",
+    "ACS OpenML metadata only; no rows acquired",
+    "Paper PDFs remain private; do not redistribute licensed PDFs"
+  ]
+}

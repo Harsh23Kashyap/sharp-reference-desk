@@ -1,0 +1,12 @@
+.venv/
+data/
+papers/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+analysis/private-*
+results/private-*
+website/qa/
+website/dist/
+.DS_Store
+*.log
