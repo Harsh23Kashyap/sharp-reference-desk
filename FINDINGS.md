@@ -11,7 +11,7 @@ The application demonstrates a second, distinct finding: an exact explanation's 
 - Actual ShaRP individual API at the pinned upstream revision. All 48 full-background native explanations matched our independently enumerated oracle within 1e-10.
 - 5,760 saved sampled explanations: 48 cases × 20 seeds × three requested-row budgets × two methods. No training, label selection, paid API, or user study.
 - Independent validator recomputed all 144,384 exact hybrid rank cells from licensed feature inputs with zero integer-rank differences; used permutation averaging for Shapley values, then checked every sampled output from saved background draws, every summary and bootstrap endpoint, and 24 default-cache comparisons.
-- Entire measured study: 25.24s CPU on the recorded Mac environment. That total includes exact checks and cache diagnostics; it is not a throughput benchmark.
+- Attribution-evaluation stage: 25.24s CPU on the recorded Mac environment. This stage includes exact checks and cache diagnostics. Aggregation, bootstrap and independent validation ran separately; this is not a throughput benchmark.
 
 ## All frozen budgets
 
