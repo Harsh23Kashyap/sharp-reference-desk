@@ -108,6 +108,21 @@
       "path": "sources/sharp--utils--_rank_utils.py",
       "sha256": "5b4053931863f775f904d91bba88c96461d1181582d9242640ca03b58a0852bc",
       "coverage": "read to EOF"
+    },
+    {
+      "path": "data/upstream/DataResponsibly-ShaRP-6543226/sharp/__init__.py",
+      "sha256": "aca1694b9ee15490fa2d8cc1152035ec64a2dfdc532dac7c49e1834929705ff0",
+      "coverage": "read to EOF, dependency/import interface"
+    },
+    {
+      "path": "data/upstream/DataResponsibly-ShaRP-6543226/sharp/visualization/_visualization.py",
+      "sha256": "cfb52ee6a0a3faa41d5821d16b97c030b3507bc2b5969a3bb1d80481bdc69b96",
+      "coverage": "read to EOF, dependency/import interface"
+    },
+    {
+      "path": "data/upstream/DataResponsibly-ShaRP-6543226/sharp/_min_dependencies.py",
+      "sha256": "cb7d5961e0e6003988a97b75dec7dfb1d368b5b451869a4f62e20629801bbd7d",
+      "coverage": "read to EOF, dependency/import interface"
     }
   ],
   "exclusions": [
@@ -118,8 +133,8 @@
     "Paper PDFs remain private; do not redistribute licensed PDFs"
   ],
   "implementation_sha256": {
-    "scripts/study.py": "40aa1ab137851e38a515b427580fd71d66f0f344f242871b7bb7203dcb590182",
-    "scripts/check_results.py": "134fd77d01dce147d3f9b65f44d5ec626ab65bf916370d16e953adb996966dbd",
-    "tests/test_study.py": "0098d04f0f1be9af5275737153da5e0dbe3ee80545f642537aff1238857f44aa"
+    "scripts/study.py": "8a43ca12d6b411189d95e3b2eb7c4e4dcfbff1ec94935e1f944c8e1ea336bce6",
+    "scripts/check_results.py": "5084a0788edbf94d8b129262f626bc9539b848c6c6b77169cdb01e76cbdf29f0",
+    "tests/test_study.py": "4d87da0a1d7f1f041cc2be04caee3fa66670bedbe57ec9655201b95e8a0b2708"
   }
 }
