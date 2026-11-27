@@ -180,8 +180,14 @@
     byId("seed-readout").textContent = `${state.seed} / 19 · 20 fixed runs`;
     const cumulative = [exp.values[15]];
     exp.phi.forEach((v) => cumulative.push(cumulative.at(-1) - v));
-    const low = Math.min(0, ...cumulative) - 4,
-      high = Math.max(189, ...cumulative) + 4;
+    const extents = [...cumulative];
+    if (exp.ranges) {
+      exp.ranges.forEach((range, j) => {
+        extents.push(cumulative[j] - range[0], cumulative[j] - range[1]);
+      });
+    }
+    const low = Math.min(0, ...extents) - 4,
+      high = Math.max(189, ...extents) + 4;
     const scale = (v) => ((v - low) / (high - low)) * 380;
     const ruler = `<div class="waterfall-axis"><span>Lower rank is better</span><div><span style="left:${(scale(0) / 380) * 100}%">0</span><span style="left:${(scale(95) / 380) * 100}%">95</span><span style="left:${(scale(189) / 380) * 100}%">189</span></div><span>Rank units</span></div>`;
     byId("waterfall-plot").innerHTML =
