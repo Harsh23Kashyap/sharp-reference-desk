@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="A reproducible ShaRP ranking explanation study: exact references, sampled attributions and a working reference-population audit"
+    />
+    <title>Reference Desk · Ranking explanation study</title>
+    <link
+      rel="preload"
+      href="./fonts/plex-sans.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <style id="ui-page-styles">
+      /* STYLE */
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#audit">Skip to ranking audit</a>
+    <main id="ui-content">
+      <header class="shell masthead">
+        <a class="wordmark" href="#"
+          >Reference Desk <span>Ranking explanations</span></a
+        >
+        <nav aria-label="Main">
+          <a href="#audit">Open the desk</a><a href="#results">The experiment</a
+          ><a href="#method">Methods</a
+          ><button id="motion" aria-pressed="false">Pause motion</button
+          ><button id="theme">Dark theme</button>
+        </nav>
+      </header>
+      <section class="shell hero" aria-labelledby="title">
+        <div class="hero-copy">
+          <p class="eyebrow">One rank, several explanations</p>
+          <h1 id="title">The reference changes the story</h1>
+          <p class="lead">
+            A department’s position stays fixed. Change who you compare it with,
+            and the features explaining that position can change.
+          </p>
+          <p class="finding">
+            <strong>18 of 48</strong> exact explanations changed their leading
+            feature against an upper-half reference
+          </p>
+          <a class="primary" href="#audit"
+            >Compare the explanations
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14m-5-5 5 5-5 5" /></svg
+          ></a>
+          <p class="byline">
+            A local study by Harsh Kashyap, building on
+            <a href="https://arxiv.org/abs/2401.16744">ShaRP</a> by Pliatsika
+            and colleagues, including Julia Stoyanovich
+          </p>
+        </div>
+        <figure class="instrument">
+          <div class="figure-head">
+            <span>Same department · two reference questions</span
+            ><button id="replay" aria-label="Replay reference explanation">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 10a8 8 0 1 1 1 9M4 4v6h6" />
+              </svg>
+            </button>
+          </div>
+          <!-- HERO -->
+          <figcaption><!-- HERO_CAPTION --></figcaption>
+          <span class="figure-stamp"
+            >Measured output / historical 2013–2023 snapshot</span
+          >
+        </figure>
+      </section>
+      <div class="shell evidence-strip">
+        <div>
+          <strong>189</strong><span>departments in the fixed universe</span>
+        </div>
+        <div>
+          <strong>48 × 20</strong><span>focal cases × sampled runs</span>
+        </div>
+        <div>
+          <strong>5,760</strong><span>measured sampled explanations</span>
+        </div>
+        <p>
+          The sampling extension’s primary result was inconclusive. This page
+          keeps that result alongside the reference-population finding.
+        </p>
+      </div>
+      <section
+        id="results"
+        class="shell section"
+        aria-labelledby="result-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="section-number">01 / The sampling experiment</p>
+            <h2 id="result-title">
+              Less error in the point estimate. An uncertain primary result.
+            </h2>
+          </div>
+          <p>
+            A small extension reuses one background sample across all feature
+            coalitions. Both methods receive the same requested hybrid-row
+            budget. Exact full-reference calculations supply the comparison.
+          </p>
+        </div>
+        <div class="result-layout">
+          <figure class="result-chart">
+            <!-- ERROR_CHART -->
+            <figcaption>
+              Mean Euclidean attribution error in rank units; lower is better.
+              Each point includes 48 cases and 20 seeds. These are three frozen
+              budgets, without a smoothed trend.
+            </figcaption>
+          </figure>
+          <div class="primary-readout">
+            <p class="small-label">
+              Prespecified primary · 1,024 requested rows
+            </p>
+            <p class="large-number">−0.59 <span>rank units</span></p>
+            <p>Shared minus native mean error</p>
+            <div class="interval"><!-- INTERVAL --></div>
+            <p class="caption">
+              Empirical 95% interval [−1.30, +0.15] includes zero. Resampling
+              cases and seeds describes this study, not future institutions or
+              deployments.
+            </p>
+            <p class="quiet-callout">
+              The favorable 2,048-row result is secondary. Shared draws and
+              greater reference-row coverage change together.
+            </p>
+          </div>
+        </div>
+        <details>
+          <summary>Exact numbers, costs and tradeoffs</summary>
+          <!-- RESULT_TABLE -->
+          <p>
+            Native uses 8/16/32 background rows per marginal; shared uses
+            32/64/128 for a reusable 16-coalition table. The experiment does not
+            isolate common draws from this larger reference coverage. At 512
+            requests the shared method’s full-reference reconstruction gap was
+            worse, 9.49 versus 5.16.
+          </p>
+          <p>
+            The released default memoizes scores. Across 24 prespecified checks
+            it scored a mean 549.25 actual rows for 1,024 requests, with
+            unchanged attributions. The primary cache-off timings do not
+            establish a default-runtime speedup.
+          </p>
+        </details>
+      </section>
+      <section id="audit" tabindex="-1" class="shell section" aria-labelledby="audit-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-number">02 / The application</p>
+            <h2 id="audit-title">Ask a different reference question</h2>
+          </div>
+          <p>
+            Inspect an exact explanation, then separate the choice of reference
+            population from Monte Carlo variation. The controls replay saved
+            calculations; no inference runs in your browser.
+          </p>
+        </div>
+        <div id="loading" role="status">Loading the 48 measured cases…</div>
+        <div class="audit-layout" id="audit-desk" hidden>
+          <section class="case-selector" aria-label="Department selection">
+            <label for="search">Find a department</label
+            ><input
+              id="search"
+              type="search"
+              placeholder="Search the measured cases"
+              autocomplete="off"
+            />
+            <div class="list-heading">
+              <span id="case-count">48 cases</span
+              ><a href="#selected-case">Skip to explanation</a>
+            </div>
+            <ul id="case-list" class="case-list"></ul>
+            <div id="empty" hidden>
+              <p>No measured cases match that search</p>
+              <button id="reset">Reset search</button>
+            </div>
+          </section>
+          <article id="selected-case" tabindex="-1">
+            <div class="case-heading">
+              <div>
+                <p class="small-label" id="rank-label"></p>
+                <h3 id="case-title"></h3>
+              </div>
+              <button id="export">
+                Export this audit
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5" />
+                </svg>
+              </button>
+            </div>
+            <div class="control-block">
+              <p id="reference-label">Reference population</p>
+              <div
+                class="segments"
+                role="group"
+                aria-labelledby="reference-label"
+              >
+                <button data-reference="all" aria-pressed="true">
+                  All other departments</button
+                ><button data-reference="upper" aria-pressed="false">
+                  Upper half</button
+                ><button data-reference="lower" aria-pressed="false">
+                  Lower half
+                </button>
+              </div>
+              <p id="reference-note" class="caption"></p>
+            </div>
+            <div class="control-block">
+              <p id="estimator-label">Explanation</p>
+              <div
+                class="segments"
+                role="group"
+                aria-labelledby="estimator-label"
+              >
+                <button data-method="exact" aria-pressed="true">
+                  Exact reference</button
+                ><button data-method="native" aria-pressed="false">
+                  Native sampled</button
+                ><button data-method="shared" aria-pressed="false">
+                  Shared background
+                </button>
+              </div>
+              <p id="sampling-scope" class="caption"></p>
+            </div>
+            <div id="sample-controls" hidden>
+              <div class="control-block">
+                <p id="budget-label">Requested hybrid rows</p>
+                <div
+                  class="segments compact"
+                  role="group"
+                  aria-labelledby="budget-label"
+                >
+                  <button data-budget="512" aria-pressed="false">512</button
+                  ><button data-budget="1024" aria-pressed="true">1,024</button
+                  ><button data-budget="2048" aria-pressed="false">
+                    2,048
+                  </button>
+                </div>
+              </div>
+              <div class="seed-heading">
+                <p id="seed-label">Measured seed</p>
+                <span id="seed-readout" class="caption"></span>
+              </div>
+              <div
+                id="seed-buttons"
+                class="seed-buttons"
+                role="group"
+                aria-labelledby="seed-label"
+              ></div>
+            </div>
+            <figure class="waterfall">
+              <div class="plot-head">
+                <span>Attribution to rank position</span
+                ><span>Positive values support the better rank</span>
+              </div>
+              <div id="waterfall-plot"></div>
+              <figcaption id="waterfall-caption"></figcaption>
+            </figure>
+            <div class="case-readout" id="case-readout"></div>
+            <details open class="feature-details">
+              <summary>Feature values and measured attributions</summary>
+              <div class="table-scroll">
+                <table>
+                  <caption id="feature-caption"></caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Feature</th>
+                      <th scope="col">Count</th>
+                      <th scope="col">Attribution</th>
+                      <th scope="col">20-seed range</th>
+                    </tr>
+                  </thead>
+                  <tbody id="feature-rows"></tbody>
+                </table>
+              </div>
+            </details>
+            <details>
+              <summary>What would this audit be used for?</summary>
+              <p>
+                A ranking analyst can record the comparison population behind an
+                explanation, inspect whether its leading feature survives
+                repeated sampling, and export that record before presenting a
+                result. Changing the reference population changes the question
+                being asked. It does not validate a ranking’s fairness or
+                establish a causal effect.
+              </p>
+              <p>
+                This is a historical publication-feature example, not a tool for
+                judging an institution’s quality or choosing an admissions
+                outcome.
+              </p>
+            </details>
+            <p
+              id="interaction-status"
+              class="sr-only"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </article>
+        </div>
+      </section>
+      <section id="method" class="shell section" aria-labelledby="method-title">
+        <div class="method-layout">
+          <div>
+            <p class="section-number">03 / Reproduction boundaries</p>
+            <h2 id="method-title">A small experiment with an exact check</h2>
+            <p class="method-lead">
+              The useful output is an explanation you can inspect and reproduce,
+              including where the extension failed to establish an improvement.
+            </p>
+            <a
+              class="text-link"
+              href="https://github.com/Harsh23Kashyap/sharp-reference-desk"
+              >Read the code and saved evidence
+              <span aria-hidden="true">↗</span></a
+            >
+          </div>
+          <div>
+            <details open>
+              <summary>What was reproduced?</summary>
+              <p>
+                The authors’ four-feature CSRankings example scorer and actual
+                ShaRP individual API, pinned to one source revision. The
+                full-background API matched all 48 independent exact
+                explanations. The broader paper’s datasets, user study and
+                fairness claims were not reproduced.
+              </p>
+            </details>
+            <details>
+              <summary>Why can the reference change an exact answer?</summary>
+              <p>
+                An explanation averages feature replacements from a chosen
+                population. Here the ranking universe always contains the same
+                189 departments. Replacements come from all other departments,
+                the upper score half, or the lower score half. All three are
+                valid but different explanatory questions.
+              </p>
+              <p>
+                Upper-half references changed the largest absolute feature in
+                18/48 cases; lower-half references changed it in 16/48. No
+                reference was selected to favor a department. This is reference
+                sensitivity, distinct from sampling error.
+              </p>
+            </details>
+            <details>
+              <summary>Which rank definition was preserved?</summary>
+              <p>
+                The released cached rank path counts existing scores greater
+                than or equal to a hybrid score. Eight dataset entries repeat an
+                existing score. A tied-score toy witness produces rank 3 under
+                this path and rank 2 under the alternate insertion path; an
+                above-all witness produces 0 versus 1. The study preserves and
+                tests this boundary rather than silently changing the baseline.
+              </p>
+            </details>
+            <details>
+              <summary>What remains uncertain?</summary>
+              <p>
+                The primary interval includes zero. More distinct background
+                rows and shared-draw reuse change together; cache policies
+                affect actual cost. One historical universe, one scorer and 48
+                selected cases cannot establish a general algorithmic
+                improvement. Observed seed ranges are not certified confidence
+                bands. A human study would be needed to test whether the audit
+                helps readers.
+              </p>
+            </details>
+            <details>
+              <summary>Sources and reading coverage</summary>
+              <p>
+                <a href="https://arxiv.org/abs/2401.16744">ShaRP v5</a>: full
+                30-page text, references and appendices.
+                <a href="https://arxiv.org/abs/2601.12654"
+                  >Explanation Multiplicity in SHAP v3</a
+                >: full 39-page text and appendices, used to interpret reference
+                sensitivity and rank changes. The
+                <a
+                  href="https://github.com/DataResponsibly/ShaRP/tree/6543226b7c4952aab61a15a977964344cabbf929"
+                  >released implementation</a
+                >
+                and
+                <a href="https://zenodo.org/records/11234896"
+                  >author-released data</a
+                >
+                are pinned. The repository’s coverage ledger names all source
+                files read and exclusions.
+              </p>
+            </details>
+          </div>
+        </div>
+        <div class="downloads">
+          <a href="downloads/FINDINGS.md"
+            >Findings <span>Results, limits and next experiment</span></a
+          ><a href="downloads/PROTOCOL.md"
+            >Frozen protocol <span>Before the measured evaluation</span></a
+          ><a href="downloads/summary.csv" download
+            >Numerical results <span>All three budgets · CSV</span></a
+          ><a href="downloads/study.json" download
+            >Complete measured output
+            <span>Attributions, draws and exact rank tables · JSON</span></a
+          >
+        </div>
+      </section>
+      <footer class="shell footer">
+        <p>
+          Harsh Kashyap · Research implementation and audit application<br />Codex
+          assisted with code, checks and presentation
+        </p>
+        <p>
+          CSRankings author snapshot © João Fonseca,
+          <a href="https://zenodo.org/records/11234896">CC BY 4.0</a
+          ><br />Independent study; no faculty affiliation or endorsement
+        </p>
+      </footer>
+    </main>
+    <!-- EDITOR -->
+    <script src="./app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+name: Check and publish Reference Desk
+on:
+  push:
+    branches: [main]
+    paths: ['website/**', 'results/**', 'scripts/**', 'tests/**', 'analysis/**', '*.md', 'requirements.txt', '.github/workflows/pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - name: Install CPU study dependencies
+        run: python3 -m pip install -r requirements.txt
+      - name: Acquire pinned official source
+        run: python3 scripts/acquire.py
+      - name: Check native parity and frozen code
+        run: |
+          python3 -m pytest -q tests
+          python3 - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          frozen=json.loads(Path('analysis/reading-and-freeze.json').read_text())
+          for path,digest in frozen['implementation_sha256'].items():
+              assert hashlib.sha256(Path(path).read_bytes()).hexdigest()==digest,path
+          PY
+      - name: Check all saved results and browser data
+        run: |
+          python3 scripts/check_results.py
+          python3 scripts/check_web.py
+          python3 -m ruff check scripts tests website/build.py
+          node --check website/app.js
+      - name: Build static application
+        run: python3 website/build.py
+      - uses: actions/configure-pages@v6.0.0
+      - uses: actions/upload-pages-artifact@v5.0.0
+        with:
+          path: website/dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5.0.1
