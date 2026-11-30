@@ -1,0 +1,5 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {assess,leader} from './review.mjs';
+const raw=JSON.parse(fs.readFileSync(new URL('../website/data.json',import.meta.url)));const data={cases:raw.cases.map(c=>({...c,all:c.exact,upper:c.references.upper.phi,lower:c.references.lower.phi,counts:{all:188,upper:c.references.upper.ids.length,lower:c.references.lower.ids.length}}))};
+let upper=0,lower=0;
+for(const c of data.cases){if(leader(c.all)!==leader(c.upper))upper++;if(leader(c.all)!==leader(c.lower))lower++;for(let feature=0;feature<4;feature++){const r=assess(data,c.id,feature);assert.equal(r.rank,c.rank);assert.equal(r.references.length,3);assert.equal(r.reference_matches,[c.all,c.upper,c.lower].filter(v=>leader(v)===feature).length);assert.deepEqual(r.references.map(x=>x.phi),[c.all,c.upper,c.lower]);}}
+assert.equal(upper,18);assert.equal(lower,16);assert.equal(leader([1,-1,1,0]),0);assert.throws(()=>assess(data,-1,0));assert.throws(()=>assess(data,0,4));assert.throws(()=>assess(data,0,NaN));console.log('192 claim reviews,18/16 reference switches, tie rule and three invalid settings passed.');
