@@ -49,4 +49,4 @@ ShaRP: Venetia Pliatsika, João Fonseca, Kateryna Akhynko, Ivan Shevchenko and J
 
 Related interpretation: Hwang and colleagues, including Julia Stoyanovich, [Explanation Multiplicity in SHAP](https://arxiv.org/abs/2601.12654), v3. That paper's experimental results are not reproduced here.
 
-IBM Plex fonts are self-hosted under their SIL Open Font License; the license is in `website/fonts/OFL.txt`. The standalone Unslop design guidance is by Damir Sokolovsky (@heydamir), [heydamir/unslop](https://github.com/heydamir/unslop), CC BY 4.0, source commit 620163eedb3529d9cd23a3994ed8d287d06f760d. Codex assisted with implementation, checks and presentation. This independent project has no faculty affiliation or endorsement.
+IBM Plex fonts are self-hosted under their SIL Open Font License; the license is in `website/fonts/OFL.txt`. The standalone Unslop design guidance is by Damir Sokolovsky (@heydamir), [heydamir/unslop](https://github.com/heydamir/unslop), CC BY 4.0, source commit 620163eedb3529d9cd23a3994ed8d287d06f760d.  This independent project has no faculty affiliation or endorsement.
