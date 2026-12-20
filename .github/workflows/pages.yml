@@ -17,6 +17,8 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v7.0.1
+      - name: Prepare original inputs for frozen validation
+        run: python3 presentation/check_copy_inputs.py
       - name: Install CPU study dependencies
         run: python3 -m pip install -r requirements.txt
       - name: Acquire pinned official source
