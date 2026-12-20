@@ -20,6 +20,9 @@ The independent checker imports neither ShaRP nor the study implementation. It r
 
 Python 3.11 and a free CPU environment are sufficient. No model training, gated data, API key or paid service is needed.
 
+
+For the commands below, first use the isolated research checkout described in the [reproduction guide](presentation/REPRODUCING.md). This branch also contains maintained website and publishing changes.
+
 ```sh
 uv venv --python 3.11 .venv
 uv pip install --python .venv/bin/python -r requirements.txt
