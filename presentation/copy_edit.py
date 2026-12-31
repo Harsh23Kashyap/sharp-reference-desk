@@ -97,6 +97,8 @@ class CopyEditor(HTMLParser):
     def handle_data(self,text):
         if any(t in self.stack for t in ('script','style','pre','code','blockquote','svg')): return
         new=replace_copy(text)
+        new = new.replace('The reference changes the story', 'Same rank, different explanation')
+        new = new.replace('A local study by Harsh Kashyap, building on ShaRP by ', 'An independent study by Harsh Kashyap, building on ShaRP by ')
         if new != text:
             assert re.findall(r'\d+(?:\.\d+)?',text)==re.findall(r'\d+(?:\.\d+)?',new), 'Numerical copy changed'
             line,col=self.getpos();start=self.lines[line-1]+col
@@ -124,6 +126,14 @@ def visible_focus(source):
     style='<style id="study-focus-visibility">\n@layer study-focus-visibility {\n  :where(a,button,input,select,textarea,summary,[tabindex]):focus-visible {\n    outline: 2px solid #ffffff !important;\n    outline-offset: 2px !important;\n    box-shadow: 0 0 0 4px #24342d !important;\n  }\n}\n</style>\n'
     return source[:parser.head_end]+style+source[parser.head_end:]
 
+def refine_review(page):
+    if 'id="ui-content"' not in page:
+        return page
+    style = '.hero, .hero-copy, .claim-opening { min-inline-size: 0; }\n.hero h1, .claim-opening h1 { overflow-wrap: anywhere; }'
+    reflow = '<style id="study-review-reflow">@media (max-width: 480px) {' + style + '}</style>'
+    page = page.replace('</head>', reflow + '</head>', 1)
+    return page.replace('<div class="scoreboard" aria-label=', '<div class="scoreboard" role="group" aria-label=')
+
 def digest(path): return hashlib.sha256(path.read_bytes()).hexdigest()
 
 def main():
@@ -132,7 +142,7 @@ def main():
     changes=[]
     for path in sorted(root.rglob('*.html')):
         old=path.read_text();new=CopyEditor(old).edited()
-        if path.name == "index.html": new=visible_focus(new)
+        if path.name == "index.html": new=refine_review(visible_focus(new))
         if new!=old:
             changes.append({'path':str(path.relative_to(root)),'before':digest(path),'after':hashlib.sha256(new.encode()).hexdigest()})
             path.write_text(new)
