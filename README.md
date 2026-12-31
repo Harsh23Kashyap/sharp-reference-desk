@@ -1,5 +1,7 @@
 # Reference Desk
 
+[Interactive review](https://harsh23kashyap.github.io/sharp-reference-desk/upgraded/)
+
 A reproducible ranking-explanation study and a working reference-population audit, built on ShaRP. The primary sampling experiment was inconclusive: mean attribution error fell from 3.669 to 3.075 rank units at 1,024 requested hybrid rows, but the paired empirical 95% interval included zero. Changing the reference question changed the exact leading feature in 18/48 upper-half and 16/48 lower-half comparisons.
 
 The application shows those exact explanations, 5,760 saved sampled outputs and a downloadable audit record. It uses the authors’ historical 2013–2023 CSRankings snapshot and example scorer. It is not a current institutional ranking, measure of merit, admissions recommendation, causal explanation or fairness certificate.
