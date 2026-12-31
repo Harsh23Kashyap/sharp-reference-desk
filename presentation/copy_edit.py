@@ -129,7 +129,7 @@ def visible_focus(source):
 def refine_review(page):
     if 'id="ui-content"' not in page:
         return page
-    style = '.hero, .hero-copy, .claim-opening { min-inline-size: 0; }\n.hero h1, .claim-opening h1 { overflow-wrap: anywhere; }'
+    style = '.hero, .hero-copy, .claim-opening { min-inline-size: 0; }\n.hero h1, .claim-opening h1, .review-wrap h2 { overflow-wrap: anywhere; } .claim-controls select { appearance: none; text-overflow: ellipsis; overflow: hidden; padding-inline-end: 26px; background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%); background-position: right 12px center, right 7px center; background-size: 5px 5px; background-repeat: no-repeat; }'
     reflow = '<style id="study-review-reflow">@media (max-width: 480px) {' + style + '}</style>'
     page = page.replace('</head>', reflow + '</head>', 1)
     return page.replace('<div class="scoreboard" aria-label=', '<div class="scoreboard" role="group" aria-label=')
